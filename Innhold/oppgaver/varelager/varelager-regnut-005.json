@@ -1,0 +1,31 @@
+{
+  "id": "varelager-regnut-005",
+  "type": "regnut",
+  "tema": "varelager",
+  "vanskelighet": 4,
+  "tags": [
+    "edge-case",
+    "skatt",
+    "ukurans"
+  ],
+  "status": "utkast",
+  "tittel": "Nedskrivning uten skattefradrag",
+  "oppgave": "Sportsbua AS har skrevet ned varelageret for ukurans med 40 000 kr i regnskapet, fra 300 000 kr til 260 000 kr. Varene er ikke solgt eller kassert, og selskapet har skattepliktig overskudd. Selskapsskatten er 22 %. Hvor mye høyere blir årets betalbare skatt fordi nedskrivningen ikke gir fradrag?",
+  "lov": [
+    {
+      "lov": "skatteloven",
+      "paragraf": "§ 14-5",
+      "tekst": "Annet ledd c: ved fastsettelse av inntekten skal det ikke tas hensyn til opp- eller nedskrivning av verdien av beholdning av varer."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-2",
+      "tekst": "Omløpsmidler skal vurderes til laveste av anskaffelseskost og virkelig verdi."
+    }
+  ],
+  "forklaring": "Regnskapet følger laveste verdis prinsipp og viser lageret til 260 000 kr. Skattemessig skal det ikke tas hensyn til nedskrivning av varer (sktl. § 14-5 annet ledd c): skattemessig verdi er fortsatt anskaffelsesverdien, 300 000 kr.\n\nSkattepliktig inntekt blir derfor 40 000 kr høyere enn regnskapsresultatet, og betalbar skatt 40 000 × 22 % = **8 800 kr** høyere.\n\nForskjellen er midlertidig. Fradraget kommer når varene er solgt eller faktisk kassert; at de regnes som uselgelige, er ikke nok. Derfor krever bokføringsforskriften § 6-1 at både regnskapsmessig og skattemessig verdi står i lagerdokumentasjonen.",
+  "svar": 8800,
+  "toleranse": 0,
+  "enhet": "kr",
+  "hint": "Hva er skattemessig verdi av lageret, og hvor mye høyere blir inntekten?"
+}

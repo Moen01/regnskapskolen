@@ -1,0 +1,26 @@
+{
+  "id": "varelager-regnut-006",
+  "type": "regnut",
+  "tema": "varelager",
+  "vanskelighet": 4,
+  "tags": [
+    "edge-case",
+    "varetelling",
+    "lagerregnskap"
+  ],
+  "status": "utkast",
+  "tittel": "Telt 30. november",
+  "oppgave": "Byggvarehuset AS fører et betryggende lagerregnskap og talte lageret 30. november 2026: 640 000 kr til anskaffelseskost. I desember mottok selskapet varer for 210 000 kr (eks. mva). Salgsinntekten i desember var 400 000 kr (eks. mva), og de solgte varene hadde anskaffelseskost 260 000 kr. Varer med anskaffelseskost 6 000 kr ble kassert etter en vannskade. Hva er lagerverdien 31. desember?",
+  "lov": [
+    {
+      "lov": "bokføringsforskriften",
+      "paragraf": "§ 6-1",
+      "tekst": "Første ledd: den som fører et betryggende lagerregnskap, kan telle i løpet av året når tilgang og avgang fram til regnskapsårets slutt kan dokumenteres."
+    }
+  ],
+  "forklaring": "Start med tellingen og følg tilgang og avgang til årsslutt, alt til **anskaffelseskost**: 640 000 + 210 000 − 260 000 − 6 000 = **584 000 kr**.\n\nFellen er salgsinntekten: 400 000 kr er utsalgspris og inneholder fortjenesten. Lageret går ned med det varene *kostet*, ikke det de ble solgt for.\n\nÅ telle før årsslutt er bare tillatt for den som fører et betryggende lagerregnskap, og bare når tilgang og avgang fra tellingen til årsslutt kan dokumenteres (bokføringsforskriften § 6-1). De kasserte varene må derfor også ha et bilag.",
+  "svar": 584000,
+  "toleranse": 0,
+  "enhet": "kr",
+  "hint": "Lageret måles i anskaffelseskost. Hvilket av desembertallene er ikke anskaffelseskost?"
+}

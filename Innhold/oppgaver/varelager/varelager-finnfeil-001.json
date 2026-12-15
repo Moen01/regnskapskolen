@@ -1,0 +1,69 @@
+{
+  "id": "varelager-finnfeil-001",
+  "type": "finnfeil",
+  "tema": "varelager",
+  "vanskelighet": 3,
+  "tags": [
+    "varetelling",
+    "kontroll"
+  ],
+  "status": "utkast",
+  "tittel": "Tellelisten",
+  "oppgave": "Jernvare Handel AS har talt lageret. Marker radene som bryter med bokføringsforskriften § 6-1. Fem rader er feil.",
+  "lov": [
+    {
+      "lov": "bokføringsforskriften",
+      "paragraf": "§ 6-1",
+      "tekst": "Oppstillingen viser art, kvantum med måleenhet og verdi for hver vare, med summering og beregningsmåte. Den er datert og viser hvem som har talt; tellelister på papir nummereres før tellingen."
+    }
+  ],
+  "forklaring": "Fem ting mangler: hvem som har talt, nummerering av papirlistene *før* tellingen, kvantum med måleenhet for spikeren, verdi for skrujernsettene, og beregningsmåten for verdiene.\n\nKravene har en hensikt. Forhåndsnummererte lister viser at ingen ark er tatt ut eller lagt til etterpå. Art, kvantum og verdi per vare gjør at andre kan kontrollere summen. Beregningsmåten viser om verdien er anskaffelseskost eller regnet tilbake fra utsalgsverdi. Dato og navn viser at tellingen faktisk er gjort, og av hvem.",
+  "overskrift": "Varetelling, Jernvare Handel AS",
+  "elementer": [
+    {
+      "tekst": "**Dato for tellingen:** 31.12.2026",
+      "feil": false
+    },
+    {
+      "tekst": "**Telt av:** (ikke oppgitt)",
+      "feil": true,
+      "hvorfor": "Det skal fremgå hvem som har foretatt opptellingen."
+    },
+    {
+      "tekst": "**Tellelister:** papir, sidene ble nummerert da tellingen var ferdig",
+      "feil": true,
+      "hvorfor": "Tellelister på papir skal være nummerert før tellingen foretas."
+    },
+    {
+      "tekst": "**Linje 1:** Hammer 500 g · 40 stk · à 120 kr · 4 800 kr",
+      "feil": false
+    },
+    {
+      "tekst": "**Linje 2:** Spiker 50 mm · «noen esker» · 3 000 kr",
+      "feil": true,
+      "hvorfor": "Kvantum skal oppgis med måleenhet, for eksempel 60 esker."
+    },
+    {
+      "tekst": "**Linje 3:** Malerkost 50 mm · 60 stk · à 35 kr · 2 100 kr",
+      "feil": false
+    },
+    {
+      "tekst": "**Linje 4:** Skrujernsett · 25 stk · verdi ikke satt",
+      "feil": true,
+      "hvorfor": "Oppstillingen skal vise verdi for hver enkelt vare."
+    },
+    {
+      "tekst": "**Sum av linjene med verdi:** 9 900 kr",
+      "feil": false
+    },
+    {
+      "tekst": "**Skattemessig verdi:** lik regnskapsmessig verdi, ingen nedskrivning",
+      "feil": false
+    },
+    {
+      "tekst": "**Beregningsmåte for verdiene:** (ikke oppgitt)",
+      "feil": true,
+      "hvorfor": "Beregningsmåten skal fremgå: anskaffelseskost, eller beregnet fra kalkulert utsalgsverdi."
+    }
+  ]
+}

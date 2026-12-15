@@ -18,7 +18,7 @@
     { "x": 4, "y": 7, "til": "industri", "tilX": 4, "tilY": 10 }
   ],
   "folk": [
-    { "id": "fagkontor-avskrivning", "rolle": "fagkontor", "x": 4, "y": 2, "fagkontor": {"id": "avskrivning", "navn": "Avskrivningskontor", "temaer": ["avskrivning"]}, "tekst": ["Her prøves driftsmidler: aktivering, saldogrupper og salg."] },
+    { "id": "fagkontor-avskrivning", "rolle": "fagkontor", "x": 4, "y": 2, "fagkontor": {"id": "avskrivning", "navn": "Avskrivningskontor", "temaer": ["avskrivning", "varelager"]}, "tekst": ["Her prøves driftsmidler og varelager: aktivering, saldogrupper og varetelling."] },
     { "id": "folk-avskrivning", "rolle": "folk", "x": 7, "y": 5, "tekst": ["Alt slites med tiden. Også maskiner."] }
   ]
 }

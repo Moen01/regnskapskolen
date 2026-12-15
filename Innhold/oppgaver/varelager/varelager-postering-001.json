@@ -1,0 +1,73 @@
+{
+  "id": "varelager-postering-001",
+  "type": "postering",
+  "tema": "varelager",
+  "vanskelighet": 2,
+  "tags": [
+    "varekjøp",
+    "mva"
+  ],
+  "status": "utkast",
+  "tittel": "Varekjøp på kreditt",
+  "oppgave": "Sportsbua AS kjøper 80 sykkelhjelmer fra en grossist for 40 000 kr + 25 % mva, med 30 dagers kreditt. Selskapet fører varekjøp som kostnad gjennom året og retter lageret ved årsslutt. Før fakturaen.",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-4",
+      "tekst": "Første ledd: anskaffelseskost ved kjøp er kjøpspris med tillegg av kjøpsutgifter."
+    },
+    {
+      "lov": "merverdiavgiftsloven",
+      "paragraf": "§ 8-1",
+      "tekst": "Et registrert avgiftssubjekt har rett til fradrag for inngående merverdiavgift på anskaffelser til bruk i den registrerte virksomheten."
+    }
+  ],
+  "forklaring": "Varekjøpet føres til anskaffelseskost uten mva: **D 4300 40 000**. Mvaen på 10 000 kr er fradragsberettiget for en registrert virksomhet og er derfor ikke en del av anskaffelseskosten: **D 2710 10 000**. Selskapet skylder leverandøren hele beløpet: **K 2400 50 000**.\n\nKonto 1460 røres ikke nå. Med denne metoden står lageret stille gjennom året, og forskjellen mellom tellingen og bokført lager føres som beholdningsendring (4900) ved årsslutt.",
+  "kontoer": [
+    {
+      "nr": "1460",
+      "navn": "Innkjøpte varer for videresalg"
+    },
+    {
+      "nr": "1920",
+      "navn": "Bankinnskudd"
+    },
+    {
+      "nr": "2400",
+      "navn": "Leverandørgjeld"
+    },
+    {
+      "nr": "2700",
+      "navn": "Utgående merverdiavgift"
+    },
+    {
+      "nr": "2710",
+      "navn": "Inngående merverdiavgift"
+    },
+    {
+      "nr": "4300",
+      "navn": "Innkjøp av varer for videresalg"
+    },
+    {
+      "nr": "4900",
+      "navn": "Beholdningsendring"
+    }
+  ],
+  "fasit": [
+    {
+      "konto": "4300",
+      "side": "D",
+      "belop": 40000
+    },
+    {
+      "konto": "2710",
+      "side": "D",
+      "belop": 10000
+    },
+    {
+      "konto": "2400",
+      "side": "K",
+      "belop": 50000
+    }
+  ]
+}

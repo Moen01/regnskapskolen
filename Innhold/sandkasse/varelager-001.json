@@ -1,0 +1,403 @@
+{
+  "id": "varelager-001",
+  "tittel": "Kjøkkenkroken AS: desember med varetelling",
+  "selskap": "Kjøkkenkroken AS, Bergen. Butikk for kjøkkenutstyr. Avgiftspliktig (25 %), ingen ansatte. Varekjøp føres på 4300 gjennom året, og lageret på 1460 rettes etter telling.",
+  "beskrivelse": "Selskapet starter desember 2026 med 120 000 kr i banken, 200 000 kr i varelager (konto 1460, sist telt og rettet 30. november), 100 000 kr i aksjekapital og 220 000 kr i annen egenkapital. Før hver hendelse som et eget bilag i sandkassen. Måneden slutter med varetelling og nedskrivning. Sjekk saldobalansen mot fasiten og avstem banken i Bank-fanen til slutt. Kortsalget er forenklet til ett bilag per dag eller uke; i praksis dokumenteres det med dagsoppgjør. Alle beløp som ikke sier noe annet er eks. mva.",
+  "vanskelighet": 4,
+  "lov": [
+    {
+      "lov": "bokføringsforskriften",
+      "paragraf": "§ 6-1",
+      "tekst": "Første ledd: varelager skal telles ved regnskapsårets slutt."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-4",
+      "tekst": "Første ledd: anskaffelseskost ved kjøp er kjøpspris med tillegg av kjøpsutgifter."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-2",
+      "tekst": "Omløpsmidler skal vurderes til laveste av anskaffelseskost og virkelig verdi."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 4-1",
+      "tekst": "Nr. 3 sammenstillingsprinsippet: utgifter skal kostnadsføres i samme periode som tilhørende inntekt."
+    }
+  ],
+  "hendelser": [
+    {
+      "dato": "2026-12-01",
+      "tekst": "Åpningsbalanse: 120 000 kr i banken og varelager 200 000 kr (konto 1460). Aksjekapital 100 000 kr og annen egenkapital 220 000 kr."
+    },
+    {
+      "dato": "2026-12-03",
+      "tekst": "Varekjøp fra Stålgryte Engros AS: gryter og panner for 60 000 kr + 25 % mva, på kreditt."
+    },
+    {
+      "dato": "2026-12-03",
+      "tekst": "Fjordfrakt AS kjører leveransen fra grossisten til butikken: 2 000 kr + 25 % mva, betalt fra bank.",
+      "hint": "Frakt inn er en kjøpsutgift. Hvilken konto samler anskaffelseskosten for varene?"
+    },
+    {
+      "dato": "2026-12-12",
+      "tekst": "Kortsalg i uke 50: 100 000 kr inkl. 25 % mva."
+    },
+    {
+      "dato": "2026-12-15",
+      "tekst": "Fakturaen fra Stålgryte Engros AS betales fra bank."
+    },
+    {
+      "dato": "2026-12-18",
+      "tekst": "Kortsalg fredag: 60 000 kr inkl. 25 % mva."
+    },
+    {
+      "dato": "2026-12-19",
+      "tekst": "Kortsalg lørdag: 90 000 kr inkl. 25 % mva. Kortinnløseren betaler ut fredag og lørdag samlet.",
+      "hint": "Ett bilag per dag i bøkene, én linje på kontoutskriften."
+    },
+    {
+      "dato": "2026-12-22",
+      "tekst": "Salg på faktura til Kafé Bryggekanten: 20 000 kr + 25 % mva, forfall i januar."
+    },
+    {
+      "dato": "2026-12-29",
+      "tekst": "Glass fra Nordisk Glass AS for 30 000 kr leveres til butikken. Fakturaen kommer først i januar. Varene blir telt med 31. desember.",
+      "hint": "Varene er på lager. Hva skjer med varekostnaden hvis kjøpet ikke er ført? Og kan du føre mva uten faktura?"
+    },
+    {
+      "dato": "2026-12-31",
+      "tekst": "Varetelling: varene på lager har anskaffelseskost 170 000 kr, medregnet glassene fra Nordisk Glass. Konto 1460 viser 200 000 kr.",
+      "hint": "Har lageret økt eller minket? Ukjent svinn trenger ikke eget bilag: det som er borte, blir ikke telt og havner i varekostnaden."
+    },
+    {
+      "dato": "2026-12-31",
+      "tekst": "I tellingen inngår et parti kjeler av utgått modell med anskaffelseskost 15 000 kr. Partiet kan bare selges for 5 000 kr etter salgskostnader.",
+      "hint": "Laveste av anskaffelseskost og virkelig verdi. Hvor stor er forskjellen?"
+    },
+    {
+      "dato": "2026-12-31",
+      "tekst": "Kortinnløseren trekker gebyr for desember, 600 kr, ingen mva.",
+      "hint": "Står dette på kontoutskriften før du har ført det?"
+    }
+  ],
+  "fasitSaldobalanse": {
+    "1460": 160000,
+    "1500": 25000,
+    "1920": 291900,
+    "2000": -100000,
+    "2050": -220000,
+    "2400": 0,
+    "2700": -55000,
+    "2710": 15500,
+    "2960": -30000,
+    "3000": -220000,
+    "4300": 92000,
+    "4900": 40000,
+    "7770": 600
+  },
+  "kontoutskrift": {
+    "konto": "1920",
+    "utgaaende": 291900,
+    "linjer": [
+      {
+        "id": "b01",
+        "dato": "2026-12-01",
+        "tekst": "Inngående saldo",
+        "belop": 120000,
+        "bilag": [
+          1
+        ]
+      },
+      {
+        "id": "b02",
+        "dato": "2026-12-03",
+        "tekst": "Fjordfrakt AS",
+        "belop": -2500,
+        "bilag": [
+          3
+        ]
+      },
+      {
+        "id": "b03",
+        "dato": "2026-12-14",
+        "tekst": "Kortoppgjør uke 50",
+        "belop": 100000,
+        "bilag": [
+          4
+        ]
+      },
+      {
+        "id": "b04",
+        "dato": "2026-12-15",
+        "tekst": "Nettgiro Stålgryte Engros AS",
+        "belop": -75000,
+        "bilag": [
+          5
+        ]
+      },
+      {
+        "id": "b05",
+        "dato": "2026-12-21",
+        "tekst": "Kortoppgjør 18.–19. desember",
+        "belop": 150000,
+        "bilag": [
+          6,
+          7
+        ]
+      },
+      {
+        "id": "b06",
+        "dato": "2026-12-31",
+        "tekst": "Kortinnløser gebyr desember",
+        "belop": -600,
+        "bilag": [
+          12
+        ]
+      }
+    ]
+  },
+  "fasitJournal": {
+    "entries": [
+      {
+        "dato": "2026-12-01",
+        "tekst": "Åpningsbalanse",
+        "linjer": [
+          {
+            "konto": "1920",
+            "side": "D",
+            "belop": 120000
+          },
+          {
+            "konto": "1460",
+            "side": "D",
+            "belop": 200000
+          },
+          {
+            "konto": "2000",
+            "side": "K",
+            "belop": 100000
+          },
+          {
+            "konto": "2050",
+            "side": "K",
+            "belop": 220000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-03",
+        "tekst": "Varekjøp Stålgryte Engros på kreditt",
+        "linjer": [
+          {
+            "konto": "4300",
+            "side": "D",
+            "belop": 60000,
+            "mvaKode": "25"
+          },
+          {
+            "konto": "2710",
+            "side": "D",
+            "belop": 15000
+          },
+          {
+            "konto": "2400",
+            "side": "K",
+            "belop": 75000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-03",
+        "tekst": "Frakt inn, Fjordfrakt",
+        "linjer": [
+          {
+            "konto": "4300",
+            "side": "D",
+            "belop": 2000,
+            "mvaKode": "25"
+          },
+          {
+            "konto": "2710",
+            "side": "D",
+            "belop": 500
+          },
+          {
+            "konto": "1920",
+            "side": "K",
+            "belop": 2500
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-12",
+        "tekst": "Kortsalg uke 50",
+        "linjer": [
+          {
+            "konto": "1920",
+            "side": "D",
+            "belop": 100000
+          },
+          {
+            "konto": "3000",
+            "side": "K",
+            "belop": 80000,
+            "mvaKode": "25"
+          },
+          {
+            "konto": "2700",
+            "side": "K",
+            "belop": 20000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-15",
+        "tekst": "Betalt Stålgryte Engros",
+        "linjer": [
+          {
+            "konto": "2400",
+            "side": "D",
+            "belop": 75000
+          },
+          {
+            "konto": "1920",
+            "side": "K",
+            "belop": 75000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-18",
+        "tekst": "Kortsalg fredag",
+        "linjer": [
+          {
+            "konto": "1920",
+            "side": "D",
+            "belop": 60000
+          },
+          {
+            "konto": "3000",
+            "side": "K",
+            "belop": 48000,
+            "mvaKode": "25"
+          },
+          {
+            "konto": "2700",
+            "side": "K",
+            "belop": 12000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-19",
+        "tekst": "Kortsalg lørdag",
+        "linjer": [
+          {
+            "konto": "1920",
+            "side": "D",
+            "belop": 90000
+          },
+          {
+            "konto": "3000",
+            "side": "K",
+            "belop": 72000,
+            "mvaKode": "25"
+          },
+          {
+            "konto": "2700",
+            "side": "K",
+            "belop": 18000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-22",
+        "tekst": "Fakturasalg Kafé Bryggekanten",
+        "linjer": [
+          {
+            "konto": "1500",
+            "side": "D",
+            "belop": 25000
+          },
+          {
+            "konto": "3000",
+            "side": "K",
+            "belop": 20000,
+            "mvaKode": "25"
+          },
+          {
+            "konto": "2700",
+            "side": "K",
+            "belop": 5000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-29",
+        "tekst": "Avsetning varekjøp Nordisk Glass, faktura ikke mottatt",
+        "linjer": [
+          {
+            "konto": "4300",
+            "side": "D",
+            "belop": 30000
+          },
+          {
+            "konto": "2960",
+            "side": "K",
+            "belop": 30000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-31",
+        "tekst": "Beholdningsendring etter varetelling",
+        "linjer": [
+          {
+            "konto": "4900",
+            "side": "D",
+            "belop": 30000
+          },
+          {
+            "konto": "1460",
+            "side": "K",
+            "belop": 30000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-31",
+        "tekst": "Nedskrivning ukurante kjeler",
+        "linjer": [
+          {
+            "konto": "4900",
+            "side": "D",
+            "belop": 10000
+          },
+          {
+            "konto": "1460",
+            "side": "K",
+            "belop": 10000
+          }
+        ]
+      },
+      {
+        "dato": "2026-12-31",
+        "tekst": "Kortgebyr desember",
+        "linjer": [
+          {
+            "konto": "7770",
+            "side": "D",
+            "belop": 600
+          },
+          {
+            "konto": "1920",
+            "side": "K",
+            "belop": 600
+          }
+        ]
+      }
+    ]
+  }
+}
