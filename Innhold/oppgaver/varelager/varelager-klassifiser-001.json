@@ -1,0 +1,61 @@
+{
+  "id": "varelager-klassifiser-001",
+  "type": "klassifiser",
+  "tema": "varelager",
+  "vanskelighet": 1,
+  "tags": [
+    "kontoer"
+  ],
+  "status": "utkast",
+  "tittel": "Balanse eller resultat?",
+  "oppgave": "Hver konto har med varer å gjøre. Hører den til balansen eller resultatet?",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 6-2",
+      "tekst": "Balansens oppstilling: varer står først under omløpsmidler (B I)."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 6-1",
+      "tekst": "Resultatregnskap etter art: varekostnad er en egen linje under driftskostnadene."
+    }
+  ],
+  "forklaring": "Det som er **igjen** ved periodens slutt, står i balansen: varelageret (gruppe 14) og gjelden til leverandørene (2400). Det som er **brukt eller solgt** i perioden, står i resultatet: varekjøpene (4300), beholdningsendringen (4900) og salget (3000).\n\nVarekostnaden i resultatet er summen av klasse 4: årets innkjøp, rettet med endringen i lageret. Derfor påvirker én linje i balansen (lageret) resultatet direkte.",
+  "kategorier": [
+    "Balansen",
+    "Resultatet"
+  ],
+  "elementer": [
+    {
+      "tekst": "1460 Innkjøpte varer for videresalg",
+      "svar": "Balansen",
+      "hvorfor": "Klasse 1 er eiendeler. Kontoen viser varene som er igjen på lager."
+    },
+    {
+      "tekst": "4300 Innkjøp av varer for videresalg",
+      "svar": "Resultatet",
+      "hvorfor": "Klasse 4 er varekostnad. Kontoen samler årets varekjøp."
+    },
+    {
+      "tekst": "4900 Beholdningsendring",
+      "svar": "Resultatet",
+      "hvorfor": "Klasse 4. Kontoen retter varekostnaden for endringen i lageret."
+    },
+    {
+      "tekst": "1420 Varer under tilvirkning",
+      "svar": "Balansen",
+      "hvorfor": "Gruppe 14: varer som ikke er ferdige, er også lager."
+    },
+    {
+      "tekst": "2400 Leverandørgjeld",
+      "svar": "Balansen",
+      "hvorfor": "Klasse 2 er egenkapital og gjeld."
+    },
+    {
+      "tekst": "3000 Salgsinntekt, avgiftspliktig, høy sats",
+      "svar": "Resultatet",
+      "hvorfor": "Klasse 3 er inntekter."
+    }
+  ]
+}

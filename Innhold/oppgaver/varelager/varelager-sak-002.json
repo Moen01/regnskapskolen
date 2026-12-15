@@ -1,0 +1,54 @@
+{
+  "id": "varelager-sak-002",
+  "type": "sak",
+  "tema": "varelager",
+  "vanskelighet": 4,
+  "tags": [
+    "edge-case",
+    "feil",
+    "varetelling"
+  ],
+  "status": "utkast",
+  "tittel": "Pallen som ble telt to ganger",
+  "oppgave": "Les meldingen og velg svaret som beskriver virkningen riktig.",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 4-3",
+      "tekst": "Annet ledd: korrigering av feil i tidligere årsregnskap føres direkte mot egenkapitalen. Tredje ledd: små foretak kan resultatføre den."
+    },
+    {
+      "lov": "bokføringsforskriften",
+      "paragraf": "§ 6-1",
+      "tekst": "Første ledd: varelager skal telles ved regnskapsårets slutt."
+    }
+  ],
+  "forklaring": "Utgående lager 2025 var 30 000 kr for høyt. Da ble varekostnaden i 2025 for lav og **resultatet for 2025 for høyt**.\n\nDet samme tallet er inngående lager i 2026. Med riktig telling ved årsslutt 2026 blir varekostnaden i 2026 for høy med 30 000 kr, og **resultatet for 2026 for lavt**. Over to år går feilen i null, men hvert år er feil.\n\nDet fastsatte regnskapet for 2025 åpnes ikke. Er feilen vesentlig, føres rettingen direkte mot egenkapitalen (rskl. § 4-3). Uvesentlige feil resultatføres i 2026, og små foretak kan alltid velge det. Da bærer 2026 de 30 000 kr, bevisst og dokumentert. Skattemeldingen for 2025 kan måtte endres.",
+  "fra": "Daglig leder i Sportsbua AS",
+  "melding": "Vi har oppdaget at varetellingen 31.12.2025 ble 30 000 kr for høy: én pall ble telt to ganger. Årsregnskapet for 2025 er fastsatt. Tellingen 31.12.2026 er riktig. Hva betyr feilen for resultatene?",
+  "valg": [
+    {
+      "nokkel": "A",
+      "tekst": "Bare 2025 er feil. 2026 påvirkes ikke når årets telling er riktig."
+    },
+    {
+      "nokkel": "B",
+      "tekst": "Begge årene viser 30 000 kr for høyt resultat."
+    },
+    {
+      "nokkel": "C",
+      "tekst": "2025 viste 30 000 kr for høyt resultat. 2026 viser 30 000 kr for lavt hvis feilen ikke rettes."
+    },
+    {
+      "nokkel": "D",
+      "tekst": "2025 viste 30 000 kr for lavt resultat. 2026 viser 30 000 kr for høyt hvis feilen ikke rettes."
+    }
+  ],
+  "svar": "C",
+  "sporsmal": [
+    "Er årsregnskapet for 2025 fastsatt?",
+    "Er selskapet et lite foretak?",
+    "Er skattemeldingen for 2025 levert med det gale tallet?"
+  ],
+  "forslag": "Lageret 31.12.2025 var 30 000 kr for høyt, så resultatet for 2025 ble 30 000 kr for høyt. Uten retting blir 2026 tilsvarende for lavt. Vi åpner ikke 2025-regnskapet: feilen rettes i 2026, og vi ser på om skattemeldingen for 2025 må endres."
+}

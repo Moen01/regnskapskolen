@@ -1,0 +1,29 @@
+{
+  "id": "varelager-quiz-004",
+  "type": "quiz",
+  "tema": "varelager",
+  "vanskelighet": 4,
+  "tags": [
+    "edge-case",
+    "tilvirkning",
+    "små-foretak"
+  ],
+  "status": "utkast",
+  "tittel": "Tilvirkningskost i et lite foretak",
+  "oppgave": "Fjordmøbler AS er et lite foretak etter regnskapsloven og lager spisebord for lager. Hvilken påstand om anskaffelseskosten for bordene er riktig?",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-4",
+      "tekst": "Annet ledd: anskaffelseskost ved tilvirkning omfatter variable og faste tilvirkningskostnader, ikke distribusjonsutgifter. Små foretak kan unnlate å ta med de faste."
+    }
+  ],
+  "forklaring": "Anskaffelseskost ved tilvirkning omfatter **variable og faste tilvirkningskostnader** (rskl. § 5-4 annet ledd): materialer og produksjonslønn, men også en andel av for eksempel leie og avskrivning i verkstedet.\n\nSmå foretak har en lettelse: de **kan** unnlate å ta med de faste tilvirkningskostnadene. De variable må alltid med. **Distribusjonsutgifter** inngår aldri, uansett størrelse på foretaket: frakt til kunden er en salgskostnad.\n\nValget påvirker resultatet: uten faste kostnader blir lagerverdien lavere og årets kostnad høyere.",
+  "alternativer": [
+    "Faste tilvirkningskostnader må alltid være med, også i små foretak.",
+    "Små foretak kan utelate faste tilvirkningskostnader. Distribusjonsutgifter er aldri med.",
+    "Distribusjonsutgifter er med når bordet er ferdig og klart til levering.",
+    "Små foretak kan utelate både variable og faste tilvirkningskostnader."
+  ],
+  "svar": 1
+}

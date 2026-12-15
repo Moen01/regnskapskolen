@@ -1,0 +1,92 @@
+{
+  "id": "varelager-postering-004",
+  "type": "postering",
+  "tema": "varelager",
+  "vanskelighet": 5,
+  "tags": [
+    "edge-case",
+    "årsslutt",
+    "nedskrivning",
+    "periodeavgrensning"
+  ],
+  "status": "utkast",
+  "tittel": "Hele lageravslutningen i ett bilag",
+  "oppgave": "Konto 1460 viser 400 000 kr før årsavslutningen 2026 (lageret 1. januar). Tellingen 31. desember viser varer med anskaffelseskost 350 000 kr. I tellingen inngår (1) et parti med anskaffelseskost 50 000 kr som bare kan selges for 20 000 kr etter salgskostnader, og (2) varer for 25 000 kr (eks. mva) som kom 30. desember, der fakturaen ikke er mottatt og ingenting er bokført. Før årsavslutningen for lageret i ett bilag.",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-2",
+      "tekst": "Omløpsmidler skal vurderes til laveste av anskaffelseskost og virkelig verdi."
+    },
+    {
+      "lov": "bokføringsforskriften",
+      "paragraf": "§ 6-1",
+      "tekst": "Første ledd: varelager skal telles ved regnskapsårets slutt."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 4-1",
+      "tekst": "Nr. 3 sammenstillingsprinsippet: utgifter skal kostnadsføres i samme periode som tilhørende inntekt."
+    }
+  ],
+  "forklaring": "Tre regler i ett bilag.\n\n**Verdien:** tellingen gir 350 000 kr, men partiet til 50 000 skal ned til 20 000. Lageret skal stå til 320 000 kr.\n\n**Beholdningsendringen:** fra 400 000 til 320 000 er en nedgang på 80 000: **D 4900 80 000, K 1460 80 000**. Nedgang gir debet på 4900, altså høyere varekostnad.\n\n**Kjøpet uten faktura:** varene er telt med, så kjøpet må med i 2026: **D 4300 25 000, K 2960 25 000**, uten mva fordi fakturaen mangler.\n\nGlemmer du avsetningen, er varekostnaden 25 000 kr for lav. Glemmer du nedskrivningen, er lageret 30 000 kr for høyt.",
+  "kontoer": [
+    {
+      "nr": "1460",
+      "navn": "Innkjøpte varer for videresalg"
+    },
+    {
+      "nr": "1920",
+      "navn": "Bankinnskudd"
+    },
+    {
+      "nr": "2400",
+      "navn": "Leverandørgjeld"
+    },
+    {
+      "nr": "2710",
+      "navn": "Inngående merverdiavgift"
+    },
+    {
+      "nr": "2960",
+      "navn": "Påløpt kostnad"
+    },
+    {
+      "nr": "4300",
+      "navn": "Innkjøp av varer for videresalg"
+    },
+    {
+      "nr": "4900",
+      "navn": "Beholdningsendring"
+    },
+    {
+      "nr": "7830",
+      "navn": "Tap på fordringer"
+    }
+  ],
+  "fasit": [
+    {
+      "konto": "4900",
+      "side": "D",
+      "belop": 80000
+    },
+    {
+      "konto": "1460",
+      "side": "K",
+      "belop": 80000,
+      "alt": [
+        "1400"
+      ]
+    },
+    {
+      "konto": "4300",
+      "side": "D",
+      "belop": 25000
+    },
+    {
+      "konto": "2960",
+      "side": "K",
+      "belop": 25000
+    }
+  ]
+}

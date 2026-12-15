@@ -1,0 +1,32 @@
+{
+  "id": "varelager-quiz-001",
+  "type": "quiz",
+  "tema": "varelager",
+  "vanskelighet": 1,
+  "tags": [
+    "begrep"
+  ],
+  "status": "utkast",
+  "tittel": "Hvor står varelageret?",
+  "oppgave": "Sportsbua AS har sykkelhjelmer på lager som skal selges til kundene. Hvor hører varelageret hjemme i regnskapet?",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-1",
+      "tekst": "Anleggsmidler er eiendeler bestemt til varig eie eller bruk. Andre eiendeler er omløpsmidler."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 6-2",
+      "tekst": "Balansens oppstilling: varer står først under omløpsmidler (B I)."
+    }
+  ],
+  "forklaring": "Varer som skal selges, er ikke bestemt til varig eie eller bruk. Da er de **omløpsmidler** (rskl. § 5-1), og i balansen står varer først under omløpsmidlene (§ 6-2 B I). I kontoplanen er det **gruppe 14**, for eksempel 1460 Innkjøpte varer for videresalg.\n\nGruppe 12 er driftsmidler som bedriften selv bruker, som inventar og maskiner. Klasse 4 er varekostnaden i resultatet: det som er *brukt opp* av varer i perioden. Lageret er det som er *igjen*.",
+  "alternativer": [
+    "Anleggsmiddel i balansen, gruppe 12",
+    "Omløpsmiddel i balansen, gruppe 14",
+    "Kortsiktig gjeld i balansen, gruppe 24",
+    "Varekostnad i resultatet, klasse 4"
+  ],
+  "svar": 1
+}

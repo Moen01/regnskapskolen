@@ -1,0 +1,25 @@
+{
+  "id": "varelager-regnut-001",
+  "type": "regnut",
+  "tema": "varelager",
+  "vanskelighet": 2,
+  "tags": [
+    "varekostnad",
+    "regning"
+  ],
+  "status": "utkast",
+  "tittel": "Årets varekostnad",
+  "oppgave": "Lageret var 120 000 kr den 1. januar. I løpet av året ble det kjøpt varer for 480 000 kr (eks. mva). Varetellingen 31. desember viser 150 000 kr. Hvor stor er varekostnaden for året?",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 4-1",
+      "tekst": "Nr. 3 sammenstillingsprinsippet: utgifter skal kostnadsføres i samme periode som tilhørende inntekt."
+    }
+  ],
+  "forklaring": "Varekostnad = inngående lager + innkjøp − utgående lager: 120 000 + 480 000 − 150 000 = **450 000 kr**.\n\nBedriften hadde varer for 600 000 kr tilgjengelig. Varer for 150 000 kr ligger fortsatt på lager og hører til neste års salg. Resten er solgt (eller borte) og skal kostnadsføres i samme periode som salgsinntekten: det er sammenstillingsprinsippet. I regnskapet blir det 4300 med 480 000 og 4900 med −30 000, fordi lageret økte.",
+  "svar": 450000,
+  "toleranse": 0,
+  "enhet": "kr",
+  "hint": "Hvor mye var tilgjengelig for salg, og hvor mye er igjen?"
+}

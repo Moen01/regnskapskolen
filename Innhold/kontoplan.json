@@ -181,6 +181,24 @@
       "rapport": "balanse"
     },
     {
+      "nr": "1420",
+      "navn": "Varer under tilvirkning",
+      "klasse": 1,
+      "gruppe": "14",
+      "type": "eiendel",
+      "okerPa": "D",
+      "rapport": "balanse"
+    },
+    {
+      "nr": "1440",
+      "navn": "Ferdige egentilvirkede varer",
+      "klasse": 1,
+      "gruppe": "14",
+      "type": "eiendel",
+      "okerPa": "D",
+      "rapport": "balanse"
+    },
+    {
       "nr": "1460",
       "navn": "Innkjøpte varer for videresalg",
       "klasse": 1,

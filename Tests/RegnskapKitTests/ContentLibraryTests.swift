@@ -15,7 +15,7 @@ final class ContentLibraryTests: XCTestCase {
     func testLoadsRepoContent() throws {
         let library = try ContentLibrary(root: ContentLocator.repoContent)
         XCTAssertGreaterThanOrEqual(library.puzzles.count, 3)
-        XCTAssertEqual(library.topics.count, 12)
+        XCTAssertEqual(library.topics.count, 13)
         XCTAssertTrue(library.loadErrors.isEmpty, library.loadErrors.map(\.description).joined(separator: "\n"))
         XCTAssertNotNil(library.puzzle(id: "grunnlag-001"))
         XCTAssertEqual(library.puzzles(tema: "mva").map(\.tema), Array(repeating: "mva", count: library.puzzles(tema: "mva").count))

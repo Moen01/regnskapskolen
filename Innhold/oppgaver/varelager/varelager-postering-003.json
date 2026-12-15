@@ -1,0 +1,71 @@
+{
+  "id": "varelager-postering-003",
+  "type": "postering",
+  "tema": "varelager",
+  "vanskelighet": 3,
+  "tags": [
+    "nedskrivning",
+    "ukurans"
+  ],
+  "status": "utkast",
+  "tittel": "Nedskrivning av ukurante varer",
+  "oppgave": "Ved tellingen 31. desember 2026 finner Sportsbua AS et parti skistøvler av fjorårets modell. Anskaffelseskosten er 60 000 kr, og partiet står med det beløpet på 1460. Støvlene kan bare selges for 25 000 kr etter salgskostnader. Før nedskrivningen.",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-2",
+      "tekst": "Omløpsmidler skal vurderes til laveste av anskaffelseskost og virkelig verdi."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 4-1",
+      "tekst": "Nr. 4 forsiktighetsprinsippet: urealisert tap skal resultatføres."
+    }
+  ],
+  "forklaring": "Varene skal stå til laveste av anskaffelseskost (60 000) og virkelig verdi (25 000). Lageret må ned med 35 000 kr: **K 1460 35 000**. Tapet er urealisert, men skal resultatføres nå: **D 4900 35 000**, som øker varekostnaden.\n\nNedskrivningen er ikke et tap på fordringer (7830) og ikke en avskrivning (6010): den gjelder varer og hører hjemme i klasse 4. Skattemessig gir nedskrivningen ikke fradrag før varene er solgt eller faktisk kassert (sktl. § 14-5 annet ledd c).",
+  "kontoer": [
+    {
+      "nr": "1460",
+      "navn": "Innkjøpte varer for videresalg"
+    },
+    {
+      "nr": "2960",
+      "navn": "Påløpt kostnad"
+    },
+    {
+      "nr": "3000",
+      "navn": "Salgsinntekt, avgiftspliktig, høy sats"
+    },
+    {
+      "nr": "4300",
+      "navn": "Innkjøp av varer for videresalg"
+    },
+    {
+      "nr": "4900",
+      "navn": "Beholdningsendring"
+    },
+    {
+      "nr": "6010",
+      "navn": "Avskrivning på transportmidler, maskiner og inventar"
+    },
+    {
+      "nr": "7830",
+      "navn": "Tap på fordringer"
+    }
+  ],
+  "fasit": [
+    {
+      "konto": "4900",
+      "side": "D",
+      "belop": 35000
+    },
+    {
+      "konto": "1460",
+      "side": "K",
+      "belop": 35000,
+      "alt": [
+        "1400"
+      ]
+    }
+  ]
+}
