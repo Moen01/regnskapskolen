@@ -10,5 +10,6 @@
   { "id": "avskrivning", "navn": "Avskrivning og driftsmidler", "maal": "Avgjøre om et kjøp skal aktiveres, velge saldogruppe og bokføre avskrivning og salg.", "rekkefolge": 9 },
   { "id": "arsoppgjor", "navn": "Årsoppgjør", "maal": "Disponere årsresultatet, kjenne fristene og vite hva som skal oppbevares.", "rekkefolge": 10 },
   { "id": "reskontro-bank", "navn": "Reskontro og bank", "maal": "Holde kundefordringer og leverandørgjeld i orden, avstemme banken og håndtere purring og tap.", "rekkefolge": 11 },
-  { "id": "valuta-korrigeringer", "navn": "Valuta og korrigeringer", "maal": "Bokføre en faktura i utenlandsk valuta med kursdifferanse, og rette feil uten å slette noe.", "rekkefolge": 12 }
+  { "id": "valuta-korrigeringer", "navn": "Valuta og korrigeringer", "maal": "Bokføre en faktura i utenlandsk valuta med kursdifferanse, og rette feil uten å slette noe.", "rekkefolge": 12 },
+  { "id": "varelager", "navn": "Varelager", "maal": "Telle, verdsette og bokføre varelageret, og regne ut varekostnaden.", "rekkefolge": 13 }
 ]

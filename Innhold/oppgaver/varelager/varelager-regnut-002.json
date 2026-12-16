@@ -1,0 +1,25 @@
+{
+  "id": "varelager-regnut-002",
+  "type": "regnut",
+  "tema": "varelager",
+  "vanskelighet": 3,
+  "tags": [
+    "FIFO",
+    "regning"
+  ],
+  "status": "utkast",
+  "tittel": "Lagerverdi etter FIFO",
+  "oppgave": "Te & Kaffe AS selger én type kaffepose og bruker FIFO. Lager 1. januar: 100 poser à 50 kr. Kjøp 10. mars: 200 poser à 55 kr. Kjøp 20. september: 150 poser à 60 kr. I løpet av året er 280 poser solgt. Hva er lagerverdien 31. desember?",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-5",
+      "tekst": "Varer kan tilordnes anskaffelseskost ved FIFO-metoden eller gjennomsnittlig anskaffelseskost når spesifikk tilordning ikke er praktisk eller hensiktsmessig."
+    }
+  ],
+  "forklaring": "450 poser var tilgjengelige, 280 er solgt, så **170 poser** er igjen. Med FIFO (først inn, først ut) regnes de eldste posene som solgt først. Lageret består da av de *nyeste* kjøpene: alle 150 posene fra september à 60 kr = 9 000 kr, og 20 poser fra mars à 55 kr = 1 100 kr. Sum **10 100 kr**.\n\nPosene er like, så spesifikk tilordning er ikke praktisk. Da tillater regnskapsloven § 5-5 FIFO eller gjennomsnittlig anskaffelseskost.",
+  "svar": 10100,
+  "toleranse": 0,
+  "enhet": "kr",
+  "hint": "Finn først antall poser som er igjen. Hvilke kjøp kommer de fra når de eldste selges først?"
+}

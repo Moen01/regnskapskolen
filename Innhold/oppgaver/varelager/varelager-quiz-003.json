@@ -1,0 +1,27 @@
+{
+  "id": "varelager-quiz-003",
+  "type": "quiz",
+  "tema": "varelager",
+  "vanskelighet": 3,
+  "tags": [
+    "anskaffelseskost"
+  ],
+  "status": "utkast",
+  "tittel": "Hva er anskaffelseskosten?",
+  "oppgave": "Regntøy Import AS kjøper et parti regnjakker fra utlandet. Kjøpspris 200 000 kr, frakt fra fabrikken til eget lager 12 000 kr, toll 8 000 kr. Senere betaler selskapet 5 000 kr for frakt ut til kundene. Alle beløp er uten mva. Hva er anskaffelseskosten for partiet?",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-4",
+      "tekst": "Første ledd: anskaffelseskost ved kjøp er kjøpspris med tillegg av kjøpsutgifter."
+    }
+  ],
+  "forklaring": "Anskaffelseskost ved kjøp er kjøpspris med tillegg av **kjøpsutgifter** (rskl. § 5-4 første ledd). Kjøpsutgifter er det som må betales for å få varen hjem: frakt inn og toll. 200 000 + 12 000 + 8 000 = **220 000 kr**.\n\nFrakt ut til kundene er en salgskostnad (6100) og kommer etter at varen er anskaffet. Den hører ikke til lagerverdien. Mva er heller ikke med når den er fradragsberettiget. Fører du frakt inn og toll som annen driftskostnad, blir lageret for lavt og årets kostnad for høy.",
+  "alternativer": [
+    "200 000 kr",
+    "212 000 kr",
+    "220 000 kr",
+    "225 000 kr"
+  ],
+  "svar": 2
+}

@@ -1,0 +1,59 @@
+{
+  "id": "varelager-sak-001",
+  "type": "sak",
+  "tema": "varelager",
+  "vanskelighet": 4,
+  "tags": [
+    "edge-case",
+    "periodeavgrensning",
+    "årsslutt"
+  ],
+  "status": "utkast",
+  "tittel": "Telt i desember, faktura i januar",
+  "oppgave": "Les meldingen og velg riktig behandling.",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 4-1",
+      "tekst": "Nr. 3 sammenstillingsprinsippet: utgifter skal kostnadsføres i samme periode som tilhørende inntekt."
+    },
+    {
+      "lov": "merverdiavgiftsloven",
+      "paragraf": "§ 15-10",
+      "tekst": "Første ledd: inngående merverdiavgift må dokumenteres med bilag for å være fradragsberettiget."
+    },
+    {
+      "lov": "merverdiavgiftsloven",
+      "paragraf": "§ 15-9",
+      "tekst": "Første ledd: beløpene oppgis i skattemeldingen for den terminen dokumentasjonen er utstedt."
+    }
+  ],
+  "forklaring": "Varene er levert og telt med i lageret 31. desember. Da må også kjøpet være med i desember. Ellers står varene i balansen uten at kjøpet er kostnadsført: varekostnaden blir 80 000 kr for lav og resultatet 80 000 kr for høyt.\n\nUten faktura settes kjøpet av: **D 4300 80 000, K 2960 80 000**, uten mva. Fradrag for inngående mva krever faktura (mval. § 15-10), og mvaen hører til terminen fakturaen er utstedt i (§ 15-9): her 1. termin 2027, også om fakturaen kommer før desember er avsluttet. I januar reverseres avsetningen, og fakturaen føres som vanlig med mva.\n\nÅ ta varene ut av tellingen (C) løser ikke noe: varene er levert og tilhører selskapet.",
+  "fra": "Kollega",
+  "melding": "Varene fra Nordgross kom 29. desember og ble telt med i varetellingen. Fakturaen på 80 000 kr + mva er datert 4. januar. Jeg bokfører kjøpet i januar når fakturaen kommer, ok?",
+  "valg": [
+    {
+      "nokkel": "A",
+      "tekst": "Ja. Kjøpet følger fakturadatoen."
+    },
+    {
+      "nokkel": "B",
+      "tekst": "Nei. Sett av kjøpet i desember uten mva: debet 4300, kredit 2960. Reverser i januar og før fakturaen som vanlig."
+    },
+    {
+      "nokkel": "C",
+      "tekst": "Nei. Ta varene ut av tellelisten, så stemmer lageret med bokføringen."
+    },
+    {
+      "nokkel": "D",
+      "tekst": "Nei. Før hele fakturaen med mva i desember, datert 31. desember."
+    }
+  ],
+  "svar": "B",
+  "sporsmal": [
+    "Når ble varene levert?",
+    "Er varene med i tellelisten?",
+    "Er kjøpet allerede ført på 4300?"
+  ],
+  "forslag": "Varene kom før årsskiftet og er telt med. Da må kjøpet også være med i desember, ellers blir varekostnaden for lav. Sett av 80 000 kr på 4300 mot 2960 uten mva, og reverser avsetningen i januar når fakturaen føres."
+}

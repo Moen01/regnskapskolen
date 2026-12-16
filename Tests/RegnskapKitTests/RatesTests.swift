@@ -34,9 +34,9 @@ final class RatesTests: XCTestCase {
 
     func testTopics() throws {
         let topics = try Topics(url: ContentLocator.repoContent.appendingPathComponent("temaer.json"))
-        XCTAssertEqual(topics.all.count, 12)
+        XCTAssertEqual(topics.all.count, 13)
         XCTAssertEqual(topics.all.first?.id, "grunnlag")
-        XCTAssertEqual(topics.all.map(\.rekkefolge), Array(1...12))
+        XCTAssertEqual(topics.all.map(\.rekkefolge), Array(1...13))
         XCTAssertNotNil(topics.topic("mva"))
         XCTAssertNil(topics.topic("nope"))
     }

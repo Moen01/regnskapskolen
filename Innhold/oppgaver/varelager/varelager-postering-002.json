@@ -1,0 +1,67 @@
+{
+  "id": "varelager-postering-002",
+  "type": "postering",
+  "tema": "varelager",
+  "vanskelighet": 2,
+  "tags": [
+    "årsslutt",
+    "beholdningsendring"
+  ],
+  "status": "utkast",
+  "tittel": "Lageret har økt",
+  "oppgave": "Konto 1460 viser 180 000 kr, som var lageret 1. januar. Varetellingen 31. desember 2026 viser varer med anskaffelseskost 210 000 kr. Alle varekjøp er ført på 4300. Før beholdningsendringen.",
+  "lov": [
+    {
+      "lov": "bokføringsforskriften",
+      "paragraf": "§ 6-1",
+      "tekst": "Første ledd: varelager skal telles ved regnskapsårets slutt."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 4-1",
+      "tekst": "Nr. 3 sammenstillingsprinsippet: utgifter skal kostnadsføres i samme periode som tilhørende inntekt."
+    }
+  ],
+  "forklaring": "Lageret har økt med 30 000 kr. Balansen skal vise det som faktisk er på lager: **D 1460 30 000**. Motposten er beholdningsendringen: **K 4900 30 000**.\n\nKrediten på 4900 *reduserer* varekostnaden. Det er riktig: en del av årets innkjøp på 4300 er ikke solgt, men ligger på lager, og skal ikke belaste årets resultat. Hadde lageret minket, ville føringen vært motsatt: debet 4900, kredit 1460.",
+  "kontoer": [
+    {
+      "nr": "1460",
+      "navn": "Innkjøpte varer for videresalg"
+    },
+    {
+      "nr": "1920",
+      "navn": "Bankinnskudd"
+    },
+    {
+      "nr": "2400",
+      "navn": "Leverandørgjeld"
+    },
+    {
+      "nr": "3000",
+      "navn": "Salgsinntekt, avgiftspliktig, høy sats"
+    },
+    {
+      "nr": "4300",
+      "navn": "Innkjøp av varer for videresalg"
+    },
+    {
+      "nr": "4900",
+      "navn": "Beholdningsendring"
+    }
+  ],
+  "fasit": [
+    {
+      "konto": "1460",
+      "side": "D",
+      "belop": 30000,
+      "alt": [
+        "1400"
+      ]
+    },
+    {
+      "konto": "4900",
+      "side": "K",
+      "belop": 30000
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "varelager-regnut-004",
+  "type": "regnut",
+  "tema": "varelager",
+  "vanskelighet": 3,
+  "tags": [
+    "laveste-verdi",
+    "regning"
+  ],
+  "status": "utkast",
+  "tittel": "Laveste verdis prinsipp",
+  "oppgave": "Sportsbua AS har tre varegrupper 31. desember. Vinterjakker: anskaffelseskost 60 000 kr, virkelig verdi 85 000 kr. Skistøvler: anskaffelseskost 40 000 kr, virkelig verdi 28 000 kr. Luer: anskaffelseskost 10 000 kr, virkelig verdi 12 000 kr. Verdien vurderes varegruppe for varegruppe. Hvilken lagerverdi skal stå i balansen?",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-2",
+      "tekst": "Omløpsmidler skal vurderes til laveste av anskaffelseskost og virkelig verdi."
+    },
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 4-1",
+      "tekst": "Nr. 4 forsiktighetsprinsippet: urealisert tap skal resultatføres."
+    }
+  ],
+  "forklaring": "Hver gruppe føres til det **laveste** av anskaffelseskost og virkelig verdi: jakker 60 000, skistøvler 28 000, luer 10 000. Sum **98 000 kr**.\n\nFellen er å sammenligne totalene: samlet anskaffelseskost er 110 000 og samlet virkelig verdi 125 000, så det ser ut som ingen nedskrivning trengs. Men merverdien i jakkene er en urealisert gevinst og kan ikke dekke tapet på skistøvlene. Urealisert tap skal resultatføres (forsiktighetsprinsippet); urealisert gevinst venter til varen er solgt. Virkelig verdi for handelsvarer er forventet salgspris minus salgskostnadene.",
+  "svar": 98000,
+  "toleranse": 0,
+  "enhet": "kr",
+  "hint": "Velg det laveste tallet for hver gruppe før du summerer."
+}

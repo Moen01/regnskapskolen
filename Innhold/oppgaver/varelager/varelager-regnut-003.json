@@ -1,0 +1,30 @@
+{
+  "id": "varelager-regnut-003",
+  "type": "regnut",
+  "tema": "varelager",
+  "vanskelighet": 3,
+  "tags": [
+    "gjennomsnitt",
+    "regning"
+  ],
+  "status": "utkast",
+  "tittel": "Lagerverdi etter gjennomsnitt",
+  "oppgave": "Skrujernet AS bruker gjennomsnittlig anskaffelseskost for hele året. Lager 1. januar: 200 stk à 40 kr. Kjøp i april: 300 stk à 45 kr. Kjøp i oktober: 500 stk à 48 kr. Tellingen 31. desember viser 240 stk. Hva er lagerverdien?",
+  "lov": [
+    {
+      "lov": "regnskapsloven",
+      "paragraf": "§ 5-5",
+      "tekst": "Varer kan tilordnes anskaffelseskost ved FIFO-metoden eller gjennomsnittlig anskaffelseskost når spesifikk tilordning ikke er praktisk eller hensiktsmessig."
+    },
+    {
+      "lov": "skatteloven",
+      "paragraf": "§ 14-5",
+      "tekst": "Annet ledd b: ved verdsettelse av ikke-individualiserbare varer anses de først anskaffede varer å være realisert først."
+    }
+  ],
+  "forklaring": "Samlet anskaffelseskost: 8 000 + 13 500 + 24 000 = 45 500 kr for 1 000 stk. Gjennomsnittet er **45,50 kr** per stk. Lageret er 240 × 45,50 = **10 920 kr**.\n\nMed FIFO ville de 240 siste kostet 48 kr per stk, altså 11 520 kr. Når prisene stiger, gir gjennomsnitt lavere lagerverdi og høyere varekostnad enn FIFO. Begge metodene er tillatt i regnskapet etter § 5-5, men metoden skal brukes likt fra år til år. Skattemessig regnes de først anskaffede varene som solgt først (sktl. § 14-5 annet ledd b). Skattemessig verdi blir da 11 520 kr, 600 kr høyere enn i regnskapet, og begge verdiene skal stå i lagerdokumentasjonen (bokføringsforskriften § 6-1).",
+  "svar": 10920,
+  "toleranse": 1,
+  "enhet": "kr",
+  "hint": "Del samlet anskaffelseskost på samlet antall, og gang med antallet som er igjen."
+}

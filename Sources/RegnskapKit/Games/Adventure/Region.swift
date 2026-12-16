@@ -74,6 +74,7 @@ public enum Regions {
         "arsoppgjor": RegionTheme(symbol: "book.closed", farge: "kredit", setning: "Året lukkes: disponering, frister og hva som må oppbevares."),
         "reskontro-bank": RegionTheme(symbol: "building.columns", farge: "skole", setning: "Kunder, leverandører og banken. Her ligger dungeonen."),
         "valuta-korrigeringer": RegionTheme(symbol: "eurosign.circle", farge: "orange", setning: "Kurser som endrer seg og feil som skal rettes uten å slette noe."),
+        "varelager": RegionTheme(symbol: "shippingbox", farge: "debet", setning: "Tell, verdsett og før lageret. Tellingen avgjør varekostnaden."),
     ]
     static let fallbackTheme = RegionTheme(symbol: "questionmark.circle", farge: "secondary", setning: "")
 

@@ -1,0 +1,27 @@
+{
+  "id": "varelager-quiz-002",
+  "type": "quiz",
+  "tema": "varelager",
+  "vanskelighet": 1,
+  "tags": [
+    "varetelling"
+  ],
+  "status": "utkast",
+  "tittel": "Når skal lageret telles?",
+  "oppgave": "Jernvare Handel AS har ikke noe lagersystem. Varekjøpene føres på 4300 gjennom året. Når krever bokføringsforskriften at varelageret telles?",
+  "lov": [
+    {
+      "lov": "bokføringsforskriften",
+      "paragraf": "§ 6-1",
+      "tekst": "Første ledd: varelager skal telles ved regnskapsårets slutt."
+    }
+  ],
+  "forklaring": "Varelageret skal telles **ved regnskapsårets slutt** (bokføringsforskriften § 6-1). Tellingen er dokumentasjonen for balanseposten: uten den vet ingen hva lageret er verdt, og varekostnaden blir et anslag.\n\nDet finnes ett unntak: den som fører et betryggende lagerregnskap, kan telle på et annet tidspunkt i året, når tilgang og avgang fram til årsslutt kan dokumenteres. Jernvare Handel har ikke lagerregnskap, så unntaket gjelder ikke her. Fjorårets tall er aldri dokumentasjon for årets lager.",
+  "alternativer": [
+    "Ved regnskapsårets slutt",
+    "Hver mva-termin",
+    "Bare når revisor ber om det",
+    "Aldri, når omsetningen er omtrent som i fjor"
+  ],
+  "svar": 0
+}
