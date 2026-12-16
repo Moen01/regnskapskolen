@@ -4,13 +4,15 @@ import SwiftUI
 /// Øv: topics with mastery bars on the left, the chosen topic's puzzles on the right.
 struct TopicsView: View {
     @Environment(AppStore.self) private var store
-    @State private var selected: String?
+    @Environment(Navigation.self) private var navigation
 
     private var topics: [Topic] { store.library?.topics ?? [] }
 
     var body: some View {
-        HStack(spacing: 0) {
-            List(topics, selection: $selected) { topic in
+        @Bindable var navigation = navigation
+        let selected = navigation.practiceTopic
+        return HStack(spacing: 0) {
+            List(topics, selection: $navigation.practiceTopic) { topic in
                 TopicRow(topic: topic, mastery: store.mastery(topic.id), seen: seen(topic.id), total: puzzles(topic.id).count)
                     .tag(topic.id)
             }
@@ -25,7 +27,7 @@ struct TopicsView: View {
             }
         }
         .themedScreenBackground()
-        .onAppear { if selected == nil { selected = topics.first?.id } }
+        .onAppear { if navigation.practiceTopic == nil { navigation.practiceTopic = topics.first?.id } }
     }
 
     private func puzzles(_ tema: String) -> [Puzzle] { store.library?.puzzles(tema: tema, includeDrafts: store.settings.showDrafts) ?? [] }

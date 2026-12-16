@@ -35,6 +35,8 @@ enum AppSection: String, CaseIterable, Identifiable {
 @Observable
 final class Navigation {
     var section: AppSection = .today
+    /// The topic picked in Øv. Kept here because the Øv screen is torn down while a puzzle is open.
+    var practiceTopic: String?
     var showOnboarding = false
 }
 

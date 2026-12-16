@@ -67,11 +67,14 @@ struct MainView: View {
                 if let error = store.loadError, store.library == nil {
                     ContentUnavailableView("Innholdet mangler", systemImage: "folder.badge.questionmark", description: Text(error))
                 } else if let puzzle = store.openPuzzle {
-                    PuzzleView(puzzle: puzzle, onResult: { store.record($0) }, onNext: store.openFromToday ? { nextToday(after: puzzle) } : nil)
+                    let stepper = stepper(for: puzzle)
+                    // I dag moves on to the next unfinished puzzle; Øv to the next one in the topic.
+                    PuzzleView(puzzle: puzzle, session: store.puzzleRun.session(for: puzzle), onResult: { store.record($0) },
+                               onNext: store.openFromToday ? { nextToday(after: puzzle) } : stepper.next, stepper: stepper)
                         .id(puzzle.id)
                         .toolbar {
                             ToolbarItem(placement: .navigation) {
-                                Button("Tilbake", systemImage: "chevron.left") { store.openPuzzle = nil }
+                                Button("Tilbake til listen", systemImage: "chevron.left") { store.closePuzzle() }
                             }
                         }
                 } else {
@@ -89,7 +92,7 @@ struct MainView: View {
             .frame(minWidth: 600)
         }
         // Picking a section in the sidebar is the way out of an open puzzle, not only the back button.
-        .onChange(of: navigation.section) { store.openPuzzle = nil }
+        .onChange(of: navigation.section) { store.closePuzzle() }
         .sheet(isPresented: $navigation.showOnboarding) { OnboardingView() }
         .overlay(alignment: .bottom) {
             if let notice = store.contentNotice ?? store.loadError, store.library != nil {
@@ -113,6 +116,17 @@ struct MainView: View {
     }
 
     private func nextToday(after puzzle: Puzzle) {
-        if let next = store.nextToday(after: puzzle) { store.open(next, fromToday: true) } else { store.openPuzzle = nil }
+        if let next = store.nextToday(after: puzzle) { store.open(next, fromToday: true) } else { store.closePuzzle() }
+    }
+
+    private func stepper(for puzzle: Puzzle) -> PuzzleStepper {
+        let list = store.openList
+        let fromToday = store.openFromToday
+        func step(to neighbour: Puzzle?) -> (() -> Void)? {
+            neighbour.map { target in { store.open(target, fromToday: fromToday) } }
+        }
+        return PuzzleStepper(position: PuzzleRun.position(of: puzzle, in: list), count: list.count,
+                             previous: step(to: PuzzleRun.previous(before: puzzle, in: list)),
+                             next: step(to: PuzzleRun.next(after: puzzle, in: list)))
     }
 }

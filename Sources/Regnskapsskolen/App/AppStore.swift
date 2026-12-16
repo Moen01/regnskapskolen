@@ -29,6 +29,8 @@ final class AppStore {
     /// The puzzle open in the detail pane, and whether it came from the day's set.
     var openPuzzle: Puzzle?
     var openFromToday = false
+    /// What the learner entered in the puzzles they have stepped through since leaving the list.
+    var puzzleRun = PuzzleRun()
 
     /// A celebration earned by the last answer, shown once the learner is on a non-game screen.
     /// Nil at launch, so a celebration never fires without an answer this session.
