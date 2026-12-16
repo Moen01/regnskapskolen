@@ -72,10 +72,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
             }
         }
         updateBadge()
-        if !store.settings.onboardingDone {
-            navigation.showOnboarding = true
-            showMainWindow(section: .today)
-        }
+        if !store.settings.onboardingDone { navigation.showOnboarding = true }
+        // Starting the app is a request to see it; the status item alone looks like nothing happened.
+        showMainWindow(section: .today)
     }
 
     func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
@@ -162,9 +161,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
             w.delegate = self
             window = w
         }
+        // A window that is already on a screen stays put; one being opened goes to where the user is.
+        if let window, !window.isVisible { moveToPointerScreen(window) }
         NSApp.setActivationPolicy(.regular)
         window?.makeKeyAndOrderFront(nil)
         NSApp.activate(ignoringOtherApps: true)
+    }
+
+    private func moveToPointerScreen(_ window: NSWindow) {
+        let screens = NSScreen.screens.map { WindowPlacement.Screen(frame: $0.frame, visibleFrame: $0.visibleFrame) }
+        let frame = WindowPlacement.frame(current: window.frame, pointer: NSEvent.mouseLocation, screens: screens)
+        if frame != window.frame { window.setFrame(frame, display: false) }
     }
 
     func windowWillClose(_ notification: Notification) {
