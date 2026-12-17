@@ -72,6 +72,19 @@ extension AppStore {
         openFromToday = fromToday
     }
 
+    /// Back to the list. The run ends, so a puzzle opened from the list again starts blank.
+    func closePuzzle() {
+        openPuzzle = nil
+        puzzleRun = PuzzleRun()
+    }
+
+    /// The list the open puzzle was picked from: the day's set, or its topic as Øv shows it.
+    var openList: [Puzzle] {
+        guard let openPuzzle else { return [] }
+        if openFromToday { return today }
+        return library?.puzzles(tema: openPuzzle.tema, includeDrafts: settings.showDrafts) ?? []
+    }
+
     /// The next unfinished puzzle in today's set after `current`, or nil when the day is done.
     func nextToday(after current: Puzzle?) -> Puzzle? {
         let done = Set(progress.days[todayKey.string]?.completed ?? [])

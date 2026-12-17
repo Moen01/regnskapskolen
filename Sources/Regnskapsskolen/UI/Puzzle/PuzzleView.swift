@@ -1,6 +1,14 @@
 import RegnskapKit
 import SwiftUI
 
+/// Forrige / Neste between the puzzles of the list this one was opened from. A nil action is an end of the list.
+struct PuzzleStepper {
+    let position: Int?
+    let count: Int
+    let previous: (() -> Void)?
+    let next: (() -> Void)?
+}
+
 /// One puzzle: the task, the input for its kind, Sjekk / Vis fasit / Forklar / Spør / Neste, and
 /// the explanation with its law references once the puzzle is done.
 struct PuzzleView: View {
@@ -8,14 +16,18 @@ struct PuzzleView: View {
     @State private var session: PuzzleSession
     @State private var explanation: String?
     @State private var showTutor = false
-    @State private var reported = false
+    @State private var reported: Bool
     let onResult: (AttemptResult) -> Void
     let onNext: (() -> Void)?
+    let stepper: PuzzleStepper?
 
-    init(puzzle: Puzzle, session: PuzzleSession? = nil, onResult: @escaping (AttemptResult) -> Void, onNext: (() -> Void)? = nil) {
+    init(puzzle: Puzzle, session: PuzzleSession? = nil, onResult: @escaping (AttemptResult) -> Void, onNext: (() -> Void)? = nil, stepper: PuzzleStepper? = nil) {
         _session = State(initialValue: session ?? PuzzleSession(puzzle: puzzle))
+        // A finished session that comes back has already been reported: it must not count twice.
+        _reported = State(initialValue: session?.isFinished ?? false)
         self.onResult = onResult
         self.onNext = onNext
+        self.stepper = stepper
     }
 
     private var puzzle: Puzzle { session.puzzle }
@@ -32,6 +44,7 @@ struct PuzzleView: View {
                     if puzzle.isEdgeCase { Pill(text: "edge case", color: .warn) }
                     if puzzle.status == .utkast || puzzle.generert { Pill(text: "utkast", color: .warn) }
                     Spacer()
+                    if let stepper { steps(stepper) }
                 }
                 Text(puzzle.tittel).font(.title2.weight(.semibold))
                 MarkdownText(puzzle.oppgave).textSelection(.enabled)
@@ -51,6 +64,25 @@ struct PuzzleView: View {
             .frame(maxWidth: 820, alignment: .leading)
         }
         .themedScreenBackground()
+        // Stepping to a neighbour and back shows what was entered, not a blank puzzle.
+        .onChange(of: session) { if stepper != nil { store.puzzleRun.keep(session) } }
+    }
+
+    private func steps(_ stepper: PuzzleStepper) -> some View {
+        HStack(spacing: 8) {
+            Button { stepper.previous?() } label: { Label("Forrige", systemImage: "chevron.left") }
+                .disabled(stepper.previous == nil)
+                .keyboardShortcut(.leftArrow, modifiers: [.command, .option])
+                .help("Forrige oppgave (⌥⌘←)")
+            if let position = stepper.position {
+                Text("\(position) av \(stepper.count)").font(.caption).foregroundStyle(.secondary).monospacedDigit()
+            }
+            Button { stepper.next?() } label: { HStack(spacing: 4) { Text("Neste"); Image(systemName: "chevron.right") } }
+                .disabled(stepper.next == nil)
+                .keyboardShortcut(.rightArrow, modifiers: [.command, .option])
+                .help("Neste oppgave (⌥⌘→)")
+        }
+        .controlSize(.small)
     }
 
     @ViewBuilder
